@@ -1,0 +1,8 @@
+id = "kujo-icons"
+name = "Kujo Icons"
+version = "0.1.0"
+schema_version = 1
+authors = ["Kujolang <contact@kujolang.ai>"]
+description = "Official Kujo file icons for light and dark Zed themes."
+repository = "https://github.com/kujolang/kujo-icons"
+icon_themes = ["icon_themes/kujo.json"]

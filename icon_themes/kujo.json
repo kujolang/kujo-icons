@@ -1,0 +1,31 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Kujo Icons",
+  "author": "Kujolang",
+  "themes": [
+    {
+      "name": "Kujo Icons Light",
+      "appearance": "light",
+      "file_suffixes": {
+        "kujo": "kujo"
+      },
+      "file_icons": {
+        "kujo": {
+          "path": "./icons/kujo-light.svg"
+        }
+      }
+    },
+    {
+      "name": "Kujo Icons Dark",
+      "appearance": "dark",
+      "file_suffixes": {
+        "kujo": "kujo"
+      },
+      "file_icons": {
+        "kujo": {
+          "path": "./icons/kujo-dark.svg"
+        }
+      }
+    }
+  ]
+}
